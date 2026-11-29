@@ -31,8 +31,6 @@ CloudDesk es una aplicación web de mesa de ayuda que permite registrar, consult
 - **Comprobación de estado:** [health.php](http://clouddesk-alb-2121637974.us-east-1.elb.amazonaws.com/health.php)
 - **Repositorio:** [GitHub — CloudDesk](https://github.com/DavidOspino2005/CloudDesk)
 
-> Entorno académico de demostración con datos ficticios. Los enlaces dependen de que los recursos de AWS permanezcan activos. La aplicación utiliza HTTP y no debe recibir información personal real ni credenciales. Se recomienda limitar el acceso a los participantes de la demostración.
-
 ## Objetivos
 
 **Objetivo general:** Implementar un sistema web de soporte técnico sobre una arquitectura distribuida en AWS, con balanceo de carga y tolerancia a fallos en la capa de aplicación.
