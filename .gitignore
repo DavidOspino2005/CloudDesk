@@ -1,0 +1,25 @@
+# Credenciales y archivos privados
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.conf
+
+# Archivos comprimidos
+*.zip
+*.tar.gz
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Configuración del editor
+.vscode/
+.idea/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
