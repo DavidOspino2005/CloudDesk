@@ -18,7 +18,7 @@ en Amazon Web Services (AWS).
 - Universidad Autónoma del Caribe
 - Programa: Ingeniería de Sistemas
 - Asignatura: Computación en la Nube
-- Proyecto final - Grupo 3
+- Proyecto final
 - Año: 2026
 
 ## Descripción del proyecto
